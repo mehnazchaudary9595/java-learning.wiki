@@ -1,4 +1,4 @@
-what is abstract  class in java?
+## what is abstract  class in java?
 
 a class in which contains abstract keyword called abstract class. it can have two method .
 
@@ -56,13 +56,14 @@ dog obj = new animal();
 obj.run();
 
 }
+
 }
-## Non abstract method:
 
 ##  what is INTERFACE IN JAVA:
 
 an interface is a referance type,similar to a class ,that can contain only constants ,method signatures,
 ststic methods and nested types.interface look like a class but it is not a class.
+
  Also, the variables declared in an interface are public, static & final by default.
 They can only be implemented by classes or extended by other interfaces.
 ### Example:
@@ -99,14 +100,23 @@ obj.Print Table();
 
 output
 5*1=5
+
 5*2=10
+
 5*3=15
+
 5*4=20
+
 5*5=25
+
 5*6=30
+
 5*7=35
+
 5*8=40
+
 5*9=45
+
 5*10=50
 
 
